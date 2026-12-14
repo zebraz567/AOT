@@ -1,0 +1,56 @@
+
+.coro{
+  font-family: "Cormorant", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+
+h2{
+  font-family: "Cormorant", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 48px;
+}
+
+h3{
+  font-family: "Cormorant", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 36px;
+}
+
+
+p{
+    font-family: "Cormorant", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 24px;
+}
+
+@font-face {
+  font-family: 'DittyFont';
+  src: url('fonts/Ditty.ttf') format('truetype'); /* Use format('opentype') if your file ends in .otf */
+}
+.main1 {
+  font-family: 'DittyFont', serif;
+  font-size: 48px;
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+
+.row div{
+    flex:1;
+}
+
+.row:nth-child(even){
+    flex-direction: row-reverse;
+}
+
