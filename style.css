@@ -56,15 +56,17 @@ body{
 
 .row{
     display: flex;
-    align-items: center;
+  align-items: center;
     gap:20px;
 }
 
 .row div{
-    flex:1;
+   flex:1;
 }
 
 .row:nth-child(even){
-    flex-direction: row-reverse;
+  flex-direction: row-reverse;
 }
+
+
 
