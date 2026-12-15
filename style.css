@@ -47,7 +47,7 @@ body{
 
 @font-face {
   font-family: 'DittyFont';
-  src: url('fonts/Ditty.ttf') format('truetype'); /* Use format('opentype') if your file ends in .otf */
+  src: url('fonts/Ditty.ttf') format('truetype'); 
 }
 .main1 {
   font-family: 'DittyFont', serif;
@@ -78,7 +78,7 @@ body{
   background-size: contain; 
   background-repeat: no-repeat;
   background-position: center;
-  transition: transform 0.6s, background-image 0.3s;
+  transition: transform 0.6s, background-image 0.25s ease;;
 }
 .f:hover{
   transform: rotateY(180deg);
@@ -160,4 +160,23 @@ body{
 .ymirfritz:hover{
   background-image: url("titans/Maintitan.webp");
   transform:rotateY(180deg) scaleX(-1);
+}
+
+.tt{
+  display: none;
+}
+
+.f:hover + .ht {
+  display: none;
+}
+
+.f:hover ~ .tt{
+  display: block;
+  animation: fd 0.4s ease;
+  
+}
+
+@keyframes fd{
+  from {opacity:0; transform:translateY(10px);}
+  to {opacity:1; transform:translateY(0);}
 }
