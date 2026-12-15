@@ -71,9 +71,13 @@ body{
 .f{
   width:40%;
   height: 300px;
-  background-size: cover;
+  height: 450px; 
+  background-size: auto;
   background-position: center;
   cursor: pointer;
+  background-size: contain; 
+  background-repeat: no-repeat;
+  background-position: center;
   transition: transform 0.6s, background-image 0.3s;
 }
 .f:hover{
@@ -86,4 +90,74 @@ body{
   background-image: url(titans/attack.jpg);
   transform: rotateY(180deg) scaleX(-1);
 }
+.armin {
+  background-image: url("images/armin.jpg");
+}
+.armin:hover{
+  background-image: url("titans/colosal.jpg");
+  transform:rotateY(180deg) scaleX(-1) ;
+}
+.riener{
+  background-image:url(images/reiner.webp);
+}
+.riener:hover{
+  background-image: url("titans/armour.webp");
+  transform: rotateY(180deg ) scaleX(-1);
+}
+.berthold{
+  background-image:  url("images/berthold.jpg");
+}
+.berthold:hover{
+  background-image: url("titans/colosalberth.jpg");
+  transform: rotateY(180deg) scaleX(-1);
+}
+.annie{
+  background-image: url("images/annie.webp");
 
+}
+.annie:hover{
+  background-image:url("titans/femaletitan.jpg");
+  transform:rotateY(180deg) scaleX(-1);
+}
+.zeke{
+  background-image: url("images/zeke.jpg");
+}
+.zeke:hover{
+  background-image:url("titans/beast.webp");
+  transform: rotateY(180deg) scaleX(-1);
+}
+.pieck{
+  background-image: url("images/pieck.jpg");
+}
+.pieck:hover{
+  background-image: url("titans/cart.jpg");
+  transform: rotateY(180deg) scaleX(-1);
+}
+.porco{
+  background-image:url("images/porco.jpg");
+}
+.porco:hover{
+  background-image:  url("titans/jawPorco.webp");
+  transform: rotateY(180deg) scaleX(-1);
+}
+.ymir{
+  background-image: url("images/ymir.webp");
+}
+.ymir:hover{
+  background-image: url("titans/jawYmir.jpg");
+  transform: rotateY(180deg) scaleX(-1) ;
+}
+.lara{
+  background-image: url("images/lara.jpg");
+}
+.lara:hover{
+  background-image: url("titans/warhamer.webp");
+  transform:rotateY(180deg) scaleX(-1);
+}
+.ymirfritz{
+  background-image:url("images/ymirf.jpg");
+}
+.ymirfritz:hover{
+  background-image: url("titans/Maintitan.webp");
+  transform:rotateY(180deg) scaleX(-1);
+}
