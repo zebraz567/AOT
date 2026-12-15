@@ -4,7 +4,8 @@ This is NotAZebra , the creator of this website.
 
 
 # About this website!
-- This website is all about ULTRIMATIX , the device that Ben uses to transform into aliens .
+- This website is all about Attack on Titan characters and titans!!!
+  
 - The website includes informations about : > All the important character in aot
                                             > All the important titans in aot
                                             > All informations with picturees !!!!
