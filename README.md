@@ -1,6 +1,6 @@
 This is NotAZebra , the creator of this website.
 
-![Utlimatrix picture](UltimatrixThumnail.png)
+![Thumbnail](Thumb.png)
 
 
 # About this website!
